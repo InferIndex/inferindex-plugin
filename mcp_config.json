@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "inferindex": {
+      "serverUrl": "https://mcp.inferindex.dev/mcp"
+    }
+  }
+}

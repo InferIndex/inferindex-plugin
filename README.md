@@ -1,6 +1,6 @@
-# InferIndex plugin for Claude Code and Codex
+# InferIndex plugin for Claude Code, Codex and Antigravity
 
-Live LLM API prices inside Claude Code, Cowork and Codex. Ask which provider is cheapest for a model, compare every
+Live LLM API prices inside Claude Code, Cowork, Codex and Google Antigravity. Ask which provider is cheapest for a model, compare every
 provider with its usage conditions, estimate what a workload will cost, check how a price moved, or find out
 whether renting GPUs to run an open model beats paying an API — your assistant answers from
 [InferIndex](https://inferindex.dev) data instead of from memory, and gives you the API call behind each number.
@@ -50,6 +50,22 @@ codex plugin add inferindex@inferindex
 
 The plugin includes the same MCP server and skill. The slash commands work only in Claude Code; in Codex, just ask
 a pricing question.
+
+## Install in Google Antigravity
+
+Once listed in the Antigravity Marketplace, you can install it directly from **Plugins > Marketplace** or with:
+
+```bash
+agy plugin install inferindex@antigravity-plugins-partners
+```
+
+Until then, clone this repository and install it locally:
+
+```bash
+agy plugin install ./inferindex-plugin
+```
+
+The plugin bundles the remote InferIndex MCP server (`mcp_config.json`) and the `llm-api-pricing` skill.
 
 ## Good to know
 

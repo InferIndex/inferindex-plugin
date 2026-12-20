@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "inferindex",
+  "displayName": "InferIndex",
+  "version": "1.2.0",
+  "description": "Compare live LLM API prices across 100+ providers, estimate workload costs, and check whether self-hosting on rented GPUs beats the API.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Which provider is cheapest for DeepSeek V3.2 right now?",
+    "Estimate the monthly cost of 1,000 requests a day with 2,000 input and 500 output tokens on gpt-oss-120b",
+    "Is it cheaper to self-host Qwen3.8 27B than to use an API?"
+  ],
+  "author": {
+    "name": "InferIndex",
+    "url": "https://inferindex.dev"
+  },
+  "homepage": "https://inferindex.dev",
+  "repository": "https://github.com/InferIndex/inferindex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "llm",
+    "pricing",
+    "api",
+    "cost",
+    "inference",
+    "gpu",
+    "mcp"
+  ]
+}
