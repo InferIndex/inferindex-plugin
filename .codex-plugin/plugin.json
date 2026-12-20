@@ -1,6 +1,6 @@
 {
   "name": "inferindex",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Compare LLM API prices across 100+ providers and aggregators: cheapest offer, provider comparison, price history, cost estimates, and whether self-hosting on rented GPUs beats the API.",
   "author": {
     "name": "InferIndex",
@@ -30,15 +30,14 @@
       "Read"
     ],
     "websiteURL": "https://inferindex.dev",
-    "privacyPolicyURL": "https://api.inferindex.dev/privacy",
-    "termsOfServiceURL": "https://api.inferindex.dev/terms",
+    "privacyPolicyURL": "https://inferindex.dev/privacy",
+    "termsOfServiceURL": "https://inferindex.dev/terms",
     "defaultPrompt": [
       "Which provider is cheapest for DeepSeek V3.2 right now?",
       "Estimate the monthly cost of 1,000 requests a day with 2,000 input and 500 output tokens on gpt-oss-120b",
       "Is it cheaper to self-host Qwen3.8 27B than to use an API?"
     ],
     "composerIcon": "./assets/icon-400.png",
-    "logo": "./assets/icon-400.png",
-    "screenshots": []
+    "logo": "./assets/icon-400.png"
   }
 }
